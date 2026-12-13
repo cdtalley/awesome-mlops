@@ -1,5 +1,25 @@
 # Awesome MLOps [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
+Drake Talley did not write the upstream list. This repository is a fork of [kelvins/awesome-mlops](https://github.com/kelvins/awesome-mlops). His notes, which are not a ranking of the catalog, are in [DRAKE_TALLEY_CURATION.md](DRAKE_TALLEY_CURATION.md).
+
+## In plain language
+
+This file is someone else's catalog of MLOps tools. Drake Talley keeps the fork as a map and writes only the notes file. He has not scored the entries.
+
+Who it is for: readers who want the upstream catalog plus a short statement of which categories show up in his own public repos.
+
+Quickstart:
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install pytest
+pytest tests/test_curation.py -q
+python check_order.py
+```
+
+Limits: a passing test checks the attribution text and that each section is alphabetically sorted. It does not prove every link in the catalog still resolves.
+
+
 A curated list of awesome MLOps tools.
 
 Inspired by [awesome-python](https://github.com/vinta/awesome-python).
@@ -288,7 +308,6 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Cascade](https://github.com/Oxid15/cascade) - Library of ML-Engineering tools for rapid prototyping and experiment management.
 * [Comet](https://github.com/comet-ml/comet-examples) - Track your datasets, code changes, experimentation history, and models.
 * [Guild AI](https://guild.ai/) - Open source experiment tracking, pipeline automation, and hyperparameter tuning.
-* [Keepsake](https://github.com/replicate/keepsake) - Version control for machine learning with support to Amazon S3 and Google Cloud Storage.
 * [Losswise](https://losswise.com) - Makes it easy to track the progress of a machine learning project.
 * [MLflow](https://mlflow.org/) - Open source platform for the machine learning lifecycle.
 * [ModelDB](https://github.com/VertaAI/modeldb/) - Open source ML model versioning, metadata, and experiment management.
@@ -510,7 +529,6 @@ Where to discover new tools and discuss about existing ones.
 
 ## Websites
 
-* [Agentic Engineering Jobs](https://agentic-engineering-jobs.com)
 * [A guide to MLOps](https://mlops.swiss-ai-center.ch/)
 * [Feature Stores for ML](http://featurestore.org/)
 * [Made with ML](https://github.com/GokuMohandas/Made-With-ML)
